@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/dell/Documents/MatrubhashaApp/Frontend/app/offline/page.tsx"],"sourcesContent":["\"use client\"\n\nexport default function OfflinePage() {\n  return (\n    <div className=\"flex min-h-screen flex-col items-center justify-center bg-background px-4 text-center\">\n      <div className=\"max-w-md space-y-4\">\n        <h1 className=\"text-4xl font-bold\">You're Offline</h1>\n        <p className=\"text-muted-foreground\">\n          It looks like you've lost your internet connection. Please check your connection and try again.\n        </p>\n        <button\n          onClick={() => window.location.reload()}\n          className=\"mt-6 rounded-lg bg-primary px-6 py-3 font-medium text-primary-foreground transition-colors hover:bg-primary/90\"\n        >\n          Try Again\n        </button>\n      </div>\n    </div>\n  )\n}\n"],"names":[],"mappings":";;;;;AAAA;;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAG,WAAU;8BAAqB;;;;;;8BACnC,8OAAC;oBAAE,WAAU;8BAAwB;;;;;;8BAGrC,8OAAC;oBACC,SAAS,IAAM,OAAO,QAAQ,CAAC,MAAM;oBACrC,WAAU;8BACX;;;;;;;;;;;;;;;;;AAMT"}}]
+}

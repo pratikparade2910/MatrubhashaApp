@@ -1,0 +1,14 @@
+{
+  "/admin/marks/page": "app/admin/marks/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/payments/page": "app/admin/payments/page.js",
+  "/admin/reports/page": "app/admin/reports/page.js",
+  "/admin/self/page": "app/admin/self/page.js",
+  "/admin/tests/[id]/edit/page": "app/admin/tests/[id]/edit/page.js",
+  "/admin/tests/page": "app/admin/tests/page.js",
+  "/admin/top10/page": "app/admin/top10/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/auth/register/page": "app/auth/register/page.js",
+  "/page": "app/page.js"
+}

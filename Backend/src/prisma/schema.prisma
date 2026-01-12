@@ -1,0 +1,141 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model MarkSheet {
+  id               String   @id @default(uuid())
+  userId           String
+  testId           String
+  fileUrl          String
+  score            Float?
+  verifiedByAdmin  String?
+  status         MarkStatus @default(PENDING)
+  uploadedAt       DateTime @default(now())
+  extractedText    String?  @db.LongText
+
+  user User @relation(fields: [userId], references: [id])
+  test Test @relation(fields: [testId], references: [id])
+
+  @@index([testId], map: "MarkSheet_testId_fkey")
+  @@index([userId], map: "MarkSheet_userId_fkey")
+  @@index([verifiedByAdmin], map: "MarkSheet_verifiedByAdmin_fkey")
+}
+
+model PaymentProof {
+  id               String   @id @default(uuid())
+  userId           String
+  testId           String
+  screenshotUrl    String
+  status           paymentproof_status @default(PENDING)
+  reviewedByAdmin  String?
+  createdAt        DateTime            @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+  test Test @relation(fields: [testId], references: [id])
+  reviewedBy User? @relation("PaymentReviewedBy", fields: [reviewedByAdmin], references: [id])
+
+  @@index([reviewedByAdmin], map: "PaymentProof_reviewedByAdmin_fkey")
+  @@index([status], map: "PaymentProof_status_idx")
+  @@index([testId], map: "PaymentProof_testId_fkey")
+  @@index([userId], map: "PaymentProof_userId_fkey")
+}
+
+model Test {
+  id         String   @id @default(uuid())
+  title      String
+  description String?
+  fee        Float
+  date       DateTime
+  createdBy  String
+  createdAt  DateTime @default(now())
+  link       String?
+
+  admin User @relation(fields: [createdBy], references: [id])
+
+  markSheets MarkSheet[]
+  paymentProofs PaymentProof[]
+  applications TestApplication[]
+  topStudents TopStudent[]
+
+  @@index([createdBy], map: "Test_createdBy_fkey")
+}
+
+model TestApplication {
+  id            String   @id @default(uuid())
+  userId        String
+  testId        String
+  paymentStatus testapplication_paymentStatus @default(PENDING)
+  appliedAt     DateTime                      @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+  test Test @relation(fields: [testId], references: [id])
+
+  @@unique([userId, testId], map: "TestApplication_userId_testId_key")
+  @@index([testId], map: "TestApplication_testId_fkey")
+}
+
+model TopStudent {
+  id     String @id @default(uuid())
+  testId String
+  userId String
+  score  Float
+  rank   Int
+
+  test Test @relation(fields: [testId], references: [id])
+  user User @relation(fields: [userId], references: [id])
+
+  @@unique([testId, rank], map: "TopStudent_testId_rank_key")
+  @@index([testId], map: "TopStudent_testId_idx")
+  @@index([userId], map: "TopStudent_userId_fkey")
+}
+
+model User {
+  id         String   @id @default(uuid())
+  name       String
+  email      String   @unique(map: "User_email_key")
+  password   String
+  role       user_role       @default(USER)
+  profession user_profession
+  isVerified Boolean         @default(false)
+  createdAt  DateTime        @default(now())
+
+  tests Test[]
+  applications TestApplication[]
+  paymentProofs PaymentProof[]
+  markSheets MarkSheet[]
+  topStudents TopStudent[]
+  reviewedPayments PaymentProof[] @relation("PaymentReviewedBy")
+}
+
+enum testapplication_paymentStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum paymentproof_status {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum user_role {
+  ADMIN
+  USER
+}
+
+enum user_profession {
+  STUDENT
+  TEACHER
+}
+
+enum MarkStatus {
+  PENDING
+  VERIFIED
+  REJECTED
+}

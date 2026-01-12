@@ -1,0 +1,114 @@
+[00:00:02.497] Server  LOG      ✓ Ready in 1493ms
+[00:02:03.335] Browser LOG     Navbar Debug: {"loading":true,"user":null}
+[00:02:03.335] Browser LOG     [2;38;2;124;124;124m%s[0m Navbar Debug: {"loading":true,"user":null}
+[00:02:03.335] Browser LOG     Navbar Debug: {"loading":true,"user":null}
+[00:02:03.335] Browser LOG     [2;38;2;124;124;124m%s[0m Navbar Debug: {"loading":true,"user":null}
+[00:02:03.335] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+      <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+        <RedirectBoundary>
+          <RedirectErrorBoundary router={{...}}>
+            <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+              <SegmentViewNode type="page" pagePath="page.tsx">
+                <SegmentTrieNode>
+                <HomePage>
+                  <div className="min-h-screen">
+                    <Navbar>
+                    <section>
+                    <section>
+                    <section className="relative o...">
+                      <div>
+                      <Footer>
+                        <footer className="border-t b...">
+                          <div className="mx-auto ma...">
+                            <div className="flex flex-...">
+                              <p className="text-sm te...">
++                               2026
+-                               2025
+                                ...
+                              ...
+              ...
+            ...
+
+[00:02:03.335] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:03.335] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:03.335] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:03.335] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:9000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:9000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205901110}
+[00:02:03.335] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:9000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:9000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205901112}
+[00:02:03.335] Browser LOG     SW registered:  {}
+[00:02:03.335] Browser LOG     SW registered:  {}
+[00:02:03.335] Browser LOG     Navbar Debug: {"loading":false,"user":null}
+[00:02:03.335] Browser LOG     [2;38;2;124;124;124m%s[0m Navbar Debug: {"loading":false,"user":null}
+[00:03:04.553] Server  LOG      ○ Compiling / ...
+[00:03:10.730] Server  WARN     ⚠ Cross origin request detected from 192.168.1.118 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:03:11.447] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:11.447] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:11.447] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.1.118:9000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205969252}
+[00:03:15.089] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/auth/register color: rgb(120, 120, 120) color: inherit {"dp":"/auth/register","o":"http://192.168.1.118:9000/auth/register","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205972877}
+[00:03:17.062] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/auth/login color: rgb(120, 120, 120) color: inherit {"dp":"/auth/login","o":"http://192.168.1.118:9000/auth/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205974853}
+[00:03:26.566] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768205984362}
+[00:04:22.618] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:22.825] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:22.825] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:22.825] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.1.118:9000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206038832}
+[00:04:27.855] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/auth/register color: rgb(120, 120, 120) color: inherit {"dp":"/auth/register","o":"http://192.168.1.118:9000/auth/register","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206043828}
+[00:04:31.095] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/auth/login color: rgb(120, 120, 120) color: inherit {"dp":"/auth/login","o":"http://192.168.1.118:9000/auth/login","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206047096}
+[00:05:04.133] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206080134}
+[00:14:11.922] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://192.168.1.118:9000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206627917}
+[00:14:15.311] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206631311}
+[00:16:19.466] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://192.168.1.118:9000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206755458}
+[00:16:38.272] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests","o":"http://192.168.1.118:9000/admin/tests","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206774264}
+[00:16:46.958] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests/[id]/edit","o":"http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206782956}
+[00:16:51.243] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests","o":"http://192.168.1.118:9000/admin/tests","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206787241}
+[00:16:53.611] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests/[id]/edit","o":"http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206789611}
+[00:17:13.471] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests","o":"http://192.168.1.118:9000/admin/tests","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206809472}
+[00:17:31.725] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests/[id]/edit","o":"http://192.168.1.118:9000/admin/tests/4ec436c9-0ff4-40c8-a169-69af1ba0a1e1/edit","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206827722}
+[00:17:41.421] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests","o":"http://192.168.1.118:9000/admin/tests","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206837426}
+[00:17:44.823] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://192.168.1.118:9000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206840752}
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1768053001703-522915416.png → http://192.168.1.118:3000/uploads/screenshot-1768053001703-522915416.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1768048186841-886476288.png → http://192.168.1.118:3000/uploads/screenshot-1768048186841-886476288.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1766723554011-224254060.png → http://192.168.1.118:3000/uploads/screenshot-1766723554011-224254060.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1766580841941-894522262.png → http://192.168.1.118:3000/uploads/screenshot-1766580841941-894522262.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1768053001703-522915416.png → http://192.168.1.118:3000/uploads/screenshot-1768053001703-522915416.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1768048186841-886476288.png → http://192.168.1.118:3000/uploads/screenshot-1768048186841-886476288.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1766723554011-224254060.png → http://192.168.1.118:3000/uploads/screenshot-1766723554011-224254060.png
+[00:17:44.823] Browser LOG     Converted relative URL: /uploads/screenshot-1766580841941-894522262.png → http://192.168.1.118:3000/uploads/screenshot-1766580841941-894522262.png
+[00:18:13.701] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/marks color: rgb(120, 120, 120) color: inherit {"dp":"/admin/marks","o":"http://192.168.1.118:9000/admin/marks","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206869696}
+[00:18:39.516] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/top10 color: rgb(120, 120, 120) color: inherit {"dp":"/admin/top10","o":"http://192.168.1.118:9000/admin/top10","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206895517}
+[00:18:45.582] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/reports color: rgb(120, 120, 120) color: inherit {"dp":"/admin/reports","o":"http://192.168.1.118:9000/admin/reports","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206901585}
+[00:18:48.035] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/top10 color: rgb(120, 120, 120) color: inherit {"dp":"/admin/top10","o":"http://192.168.1.118:9000/admin/top10","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206904030}
+[00:18:48.898] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/reports color: rgb(120, 120, 120) color: inherit {"dp":"/admin/reports","o":"http://192.168.1.118:9000/admin/reports","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206904890}
+[00:18:50.852] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/top10 color: rgb(120, 120, 120) color: inherit {"dp":"/admin/top10","o":"http://192.168.1.118:9000/admin/top10","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206906847}
+[00:18:52.036] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/reports color: rgb(120, 120, 120) color: inherit {"dp":"/admin/reports","o":"http://192.168.1.118:9000/admin/reports","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206908030}
+[00:18:53.784] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/top10 color: rgb(120, 120, 120) color: inherit {"dp":"/admin/top10","o":"http://192.168.1.118:9000/admin/top10","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206909781}
+[00:18:54.834] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/reports color: rgb(120, 120, 120) color: inherit {"dp":"/admin/reports","o":"http://192.168.1.118:9000/admin/reports","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206910826}
+[00:19:01.918] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/top10 color: rgb(120, 120, 120) color: inherit {"dp":"/admin/top10","o":"http://192.168.1.118:9000/admin/top10","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206917919}
+[00:19:19.199] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/self color: rgb(120, 120, 120) color: inherit {"dp":"/admin/self","o":"http://192.168.1.118:9000/admin/self","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206935204}
+[00:19:24.649] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206940643}
+[00:19:33.213] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://192.168.1.118:9000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206949205}
+[00:19:36.874] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206952862}
+[00:19:38.263] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/users color: rgb(120, 120, 120) color: inherit {"dp":"/admin/users","o":"http://192.168.1.118:9000/admin/users","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206954266}
+[00:19:40.563] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/tests color: rgb(120, 120, 120) color: inherit {"dp":"/admin/tests","o":"http://192.168.1.118:9000/admin/tests","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206956558}
+[00:19:45.381] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin/payments color: rgb(120, 120, 120) color: inherit {"dp":"/admin/payments","o":"http://192.168.1.118:9000/admin/payments","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206961346}
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1768053001703-522915416.png → http://192.168.1.118:3000/uploads/screenshot-1768053001703-522915416.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1768048186841-886476288.png → http://192.168.1.118:3000/uploads/screenshot-1768048186841-886476288.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1766723554011-224254060.png → http://192.168.1.118:3000/uploads/screenshot-1766723554011-224254060.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1766580841941-894522262.png → http://192.168.1.118:3000/uploads/screenshot-1766580841941-894522262.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1768053001703-522915416.png → http://192.168.1.118:3000/uploads/screenshot-1768053001703-522915416.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1768048186841-886476288.png → http://192.168.1.118:3000/uploads/screenshot-1768048186841-886476288.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1766723554011-224254060.png → http://192.168.1.118:3000/uploads/screenshot-1766723554011-224254060.png
+[00:19:45.381] Browser LOG     Converted relative URL: /uploads/screenshot-1766580841941-894522262.png → http://192.168.1.118:3000/uploads/screenshot-1766580841941-894522262.png
+[00:19:48.049] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.118:9000/admin color: rgb(120, 120, 120) color: inherit {"dp":"/admin","o":"http://192.168.1.118:9000/admin","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1768206964053}
